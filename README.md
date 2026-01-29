@@ -20,10 +20,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Engineering student focused on **Software Development** and **Artificial Intelligence**
-- 💻 Passionate about building projects and learning new technologies
-- 🌱 Currently learning **Machine Learning** and **AI concepts**
-- 💬 Feel free to ask me about **programming, databases, web development, and Python**
+🎓 Engineering student in Computer Systems, specialized in Software Development and Databases
+💻 Passionate about designing and building software solutions with a strong technical foundation
+🌱 Currently learning IoT (Internet of Things) and concepts related to software quality
+🛠️ Interested in applying good programming practices, testing, documentation, and optimization
+💬 Feel free to ask me about programming, databases, web development, IoT, and Python
 
 ---
 
