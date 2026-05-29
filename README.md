@@ -69,6 +69,12 @@
 
 ---
 
+
+
 ## 🔗 Contact
 
-📩 Open to collaboration, learning opportunities, and new challenges.
+📍 Yucatán, México 
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noh319785@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-adrián-noh-chuc-131332348)
