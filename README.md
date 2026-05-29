@@ -59,13 +59,10 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=JoseAdrian&show_icons=true&theme=algolia)
-<br><br>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAdrian&layout=compact&theme=algolia)
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JANC07&show_icons=true&theme=tokyonight" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JANC07&layout=compact&theme=tokyonight" height="180em"/>
+</p>
 
 ---
 
